@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kampas Cleaning Ltd</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            color: #333;
+        }
+        header {
+            background: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #0f6fc7;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1581579188871-45ea61f2a0c8?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 3px black;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        footer {
+            background: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kampas Cleaning Ltd</h1>
+        <p>Professional • Reliable • Affordable</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">Your Trusted Cleaning Partner</div>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>Kampas Cleaning Ltd provides high‑quality cleaning services for homes, offices, and businesses. Our team is trained, insured, and dedicated to delivering spotless results every time.</p>
+    </section>
+
+    <section class="section" id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Home Cleaning</h3>
+                <p>Regular and deep cleaning to keep your home fresh.</p>
+            </div>
+            <div class="card">
+                <h3>Office Cleaning</h3>
+                <p>Professional cleaning that boosts workplace hygiene.</p>
+            </div>
+            <div class="card">
+                <h3>Move‑In/Out Cleaning</h3>
+                <p>Thorough cleaning for a perfect transition.</p>
+            </div>
+            <div class="card">
+                <h3>Commercial Cleaning</h3>
+                <p>Custom cleaning solutions for all business types.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@kampascleaning.com</p>
+        <p>Phone: +000 000 0000</p>
+        <p>Location: Nairobi, Kenya</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Kampas Cleaning Ltd. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
